@@ -1,6 +1,6 @@
-## Hi, I'm Elise
+## About me
 
-Computer Science graduate based in Sydney, currently working at a quantitative trading firm.
+I'm a Computer Science and Data Science graduate based in Sydney, currently working at a quantitative trading firm.
 
 ## Projects
 
@@ -11,6 +11,5 @@ A platform for ingesting, processing and monitoring operational telemetry from i
 
 ## Connect
 
-📧 Email: elisemwalsh@me.com
-💼 LinkedIn: [LinkedIn](YOUR_LINKEDIN_URL)
-🌐 Personal Website (*in development*): [Elise Walsh](https://elisemwalsh.com)
+- 💼 LinkedIn: [LinkedIn](https://www.linkedin.com/in/elise-walsh-profile/)
+- 📧 Email: elisemwalsh@me.com
