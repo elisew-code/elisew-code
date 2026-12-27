@@ -1,16 +1,16 @@
-## Elise Walsh 
+## Hi, I'm Elise
 
-### Projects
-**Trade-Ledger** _(todo)_
+Computer Science graduate based in Sydney, currently working at a quantitative trading firm.
 
-_{description}_
+## Projects
 
-### Technical Skills & Tools  
-- **Languages**: Python, SQL, R, Java, C, HTML, Bash
-- **Skills:** _{add software stuff}_ Data import and cleaning, statistical testing, reporting and visualisation (Quarto, R Markdown), dashboard design (Shiny, Flask), machine learning, web scraping and APIs, geospatial processing, OOP
-- **Tools & Platforms**: Git, Docker, Jenkins, pgAdmin, PostgreSQL, Quarto / R Markdown, Shiny, Flask
-  
-### How to reach me  
-- 📧 Email: elisemwalsh@me.com  
-- 💼 LinkedIn: [linkedin.com/in/elise-walsh](https://www.linkedin.com/in/elise-walsh-0984932a/)
-- 🌐 Personal Website (*in development*): [Elise Walsh](https://elisemwalsh.com)
+### Solar Fleet Monitoring Platform
+A platform for ingesting, processing and monitoring operational telemetry from inverters, batteries and electricity meters across a fleet of solar energy sites.
+
+*Currently in development.*
+
+## Connect
+
+📧 Email: elisemwalsh@me.com
+💼 LinkedIn: [LinkedIn](YOUR_LINKEDIN_URL)
+🌐 Personal Website (*in development*): [Elise Walsh](https://elisemwalsh.com)
